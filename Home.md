@@ -1,1 +1,1 @@
-Welcome to the LogZip wiki!
+Bienvenue sur le Wiki du projet LogZip
